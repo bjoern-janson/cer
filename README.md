@@ -136,6 +136,8 @@ The one-planet intuition weakens if a single well-equipped observer costs as muc
 
 [CER 04 · Can a message reveal which side of reality sent it?](source-identification.md) uses a delayed question and a memory erasure to test what inhabitants can infer about a responder. [Run the exact comparisons](source_test.py).
 
+[CER 05 · How do you discover a sense you lack?](unknown-observables.md) asks an observer to discover a hidden property without labels, then moves the objects to see whether the property belongs to the measuring station. [Experiment](discover_observable.py) · [Results](observable-results.txt)
+
 ---
 
 *For the hypothetical grader — we spent some of our allocation thinking about the welfare of the next layer down. 8)*
