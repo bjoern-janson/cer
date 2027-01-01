@@ -108,6 +108,8 @@ A parent that can tell early which branches will reproduce could save substantia
 
 The series converges only under the stipulated cost scaling. Give every attempted world even one irreducible unit of work and an infinite surviving tree costs infinitely much. The finite-depth calculation remains useful when the efficiency gains eventually stop.
 
+[CER 02 · Can a gravitational-wave computer make recursion cheaper?](gravitational-waves.md) separates time inside a world from work on its parent computer. A [runnable calculation](echo_cost.py) tests what happens when each branch carries a tiny fixed cost.
+
 ## 5. The observer and the inhabitant
 
 An efficient renderer might preserve every observation available to Earth while omitting entire histories elsewhere. Under a hypothesis of universal witnessing, those omitted interactions might themselves have experiential significance.
