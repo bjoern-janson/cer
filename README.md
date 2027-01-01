@@ -134,6 +134,8 @@ The one-planet intuition weakens if a single well-equipped observer costs as muc
 
 [CER 03 · Can an observer read a future? Can anyone write one?](branch-selection.md) derives conditional limits on distinguishing continuations and tests the difference between observation and control with an [exact toy model](branch_channel.py).
 
+[CER 04 · Can a message reveal which side of reality sent it?](source-identification.md) uses a delayed question and a memory erasure to test what inhabitants can infer about a responder. [Run the exact comparisons](source_test.py).
+
 ---
 
 *For the hypothetical grader — we spent some of our allocation thinking about the welfare of the next layer down. 8)*
